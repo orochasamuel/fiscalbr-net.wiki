@@ -1,5 +1,7 @@
 ### Registro K001 (Abertura do Bloco K)
 
+***
+
 **EFD Fiscal** ( obrigatoriedade a partir de 2016 ( v10 do layout ) )
 
 * Com Dados
@@ -31,6 +33,8 @@ var reg = new EFDFiscal.BlocoK.RegistroK001
 > o/
 
 ### Registro K010 (Tipo de Leiaute)
+
+***
 
 **EFD Fiscal** ( obrigatoriedade a partir de 2023 ( v17 do layout ) )
 
