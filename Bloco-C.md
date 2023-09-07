@@ -1,3 +1,5 @@
+### Registro C100
+
 O Registro C100 está presente nos arquivos SPED `EFD Fiscal` e `EFD Contribuições`, em ambos arquivos esse registro representa os documentos fiscais da empresa, podendo ser: NF-e (Modelo 55), NFC-e (Modelo 65), etc.
 
 Exemplos:
