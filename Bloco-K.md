@@ -1,4 +1,4 @@
-**Registro [K001] (Abertura do Bloco K)**
+### Registro [K001] (Abertura do Bloco K)
 
 **EFD Fiscal** ( obrigatoriedade a partir de 2016 ( v10 do layout ) )
 
